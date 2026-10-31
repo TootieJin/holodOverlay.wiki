@@ -1,99 +1,104 @@
 # Requirements
-- [AviUtl ExEdit2 **(via installer)**](http://spring-fragrance.mints.ne.jp/aviutl/) *(After installing AviUtl ExEdit2, open `holodOverlay.exe` to automatically download essential plugins. You'll need to restart AviUtl ExEdit2 after this.)* 
-  - English language can be selected in `設定 > 言語の設定 > English` (`Settings > Language > English`)
-- **[PowerShell](https://github.com/PowerShell/PowerShell)**
-- Your system locale **must be `Japanese (Japan)`** (You can do this in holodOverlay, or [go here](https://github.com/TootieJin/pjsekai-overlay-APPEND/wiki/Start-Here!#changing-system-locale) to adjust on your own.)
-- Basic knowledge of AviUtl ExEdit2
-  - [Go here](https://www.youtube.com/playlist?list=PLjvcc2yii9PIr27ZsMzKymY2qST3GFF_M) for the JP Video Guide playlist. (recommended)
-  - [Go here](https://note.com/hikami_meruru/n/na72411631b95?hl=en) for the AviUtl2 Essential Tips blog (2026, JP, EN translation available)
-  - [Go here](https://www.youtube.com/playlist?list=PLKIaXWZCUwrvfr3WNG9P81aVvuCHRJXUZ) for the EN Video Guide playlist.
-  - [Go here](https://docs.aviutl2.jp/en/usage) for the Quick Guide docs in AviUtl ExEdit2.
 
-> [!CAUTION]
+*   [AviUtl ExEdit2 **(via installer)**](http://spring-fragrance.mints.ne.jp/aviutl/) *(After installing AviUtl ExEdit2, open `holodOverlay.exe` to automatically download essential plugins. You'll need to restart AviUtl ExEdit2 after this.)*
+    *   English language can be selected in `設定 > 言語の設定 > English` (`Settings > Language > English`)
+*   **[PowerShell](https://github.com/PowerShell/PowerShell)**
+*   Your system locale **must be `Japanese (Japan)`** (You can do this in holodOverlay, or [go here](https://github.com/TootieJin/pjsekai-overlay-APPEND/wiki/Start-Here!#changing-system-locale) to adjust on your own.)
+*   Basic knowledge of AviUtl ExEdit2
+    *   [Go here](https://www.youtube.com/playlist?list=PLjvcc2yii9PIr27ZsMzKymY2qST3GFF_M) for the JP Video Guide playlist. (recommended)
+    *   [Go here](https://note.com/hikami_meruru/n/na72411631b95?hl=en) for the AviUtl2 Essential Tips blog (2026, JP, EN translation available)
+    *   [Go here](https://www.youtube.com/playlist?list=PLKIaXWZCUwrvfr3WNG9P81aVvuCHRJXUZ) for the EN Video Guide playlist.
+    *   [Go here](https://docs.aviutl2.jp/en/usage) for the Quick Guide docs in AviUtl ExEdit2.
+
+> \[!CAUTION]
 > Unlike [pjsekai-overlay-APPEND](https://github.com/TootieJin/pjsekai-overlay-APPEND), this tool **does not support AviUtl** (old version).
 
 # Video Guide
+
 You'll need a clean recording that has BLACK background & ALL UI hidden (including lanes) like in the screenshot below:
 
 <img src="./icons/recording-example.png" width=70%><br>
 
 ## Sonolus
+
 <img src="./icons/sonolus-logo.png" width=128><br>
 
 Follow the steps below:
 
-0. <u>(If you're not using a custom holodori server to record)</u> Add `sonolus.holodori.best` to your custom server list in [Sonolus](https://sonolus.com/).
-1. Go to [Sonolus](https://sonolus.com/) to find your chart.
-2. <u>(If you're not using a custom holodori server to record)</u> Change your skin & SFX to the one provided by the `sonolus.holodori.best` server
+0.  <u>(If you're not using a custom holodori server to record)</u> Add `sonolus.holodori.best` to your custom server list in [Sonolus](https://sonolus.com/).
+1.  Go to [Sonolus](https://sonolus.com/) to find your chart.
+2.  <u>(If you're not using a custom holodori server to record)</u> Change your skin & SFX to the one provided by the `sonolus.holodori.best` server
 
-> [!NOTE]
-> To change to holodori skin/SFX, go to `Configuration > Skin > Select`, go back ONCE (this will navigate you to which server to select skin/SFX), then go to hololive Dreams (`sonolus.holodori.best`) to change skin/SFX from there\
-> <img width=50% src="./icons/change-skin-1.png"><img width=50% src="./icons/change-skin-2.png"><img width=50% src="./icons/change-skin-3.png"><img width=50% src="./icons/change-skin-4.png">
+> \[!NOTE]
+> To change to holodori skin/SFX, go to `Configuration > Skin > Select`, go back ONCE (this will navigate you to which server to select skin/SFX), then go to hololive Dreams (`sonolus.holodori.best`) to change skin/SFX from there\ <img width=50% src="./icons/change-skin-1.png"><img width=50% src="./icons/change-skin-2.png"><img width=50% src="./icons/change-skin-3.png"><img width=50% src="./icons/change-skin-4.png">
 
-3. Screen record the video with **BLACK Background**, **`Stage` OFF**, **`Hide UI` ON or ALL**
+3.  Screen record the video with **BLACK Background**, **`Stage` OFF**, **`Hide UI` ON or ALL**
 
-> [!NOTE]
-> To change the background, go to `Configuration > Background > Select`\
-> <img width=50% src="./icons/change-bg.png">
+> \[!NOTE]
+> To change the background, go to `Configuration > Background > Select`\ <img width=50% src="./icons/change-bg.png">
 
-4. Transfer the video file to your computer.
-5. Once done, refer to the usage guide below.
+4.  Transfer the video file to your computer.
+5.  Once done, refer to the usage guide below.
 
 # Usage Guide
-0. [Install AviUtl ExEdit2 in the Requirements section](#requirements)
-1. Download the latest version of holodOverlay [here](https://github.com/TootieJin/holodOverlay/releases/latest/).
-2. Unzip the file in a directory that **doesn't contain non-ASCII characters nor require administrative permissions** (see [here](https://github.com/TootieJin/pjsekai-overlay-APPEND/issues/5))
-3. Open `holodOverlay.exe` to automatically download essential plugins. <u>You'll need to restart AviUtl ExEdit2 after this</u>.
+
+0.  [Install AviUtl ExEdit2 in the Requirements section](#requirements)
+1.  Download the latest version of holodOverlay [here](https://github.com/TootieJin/holodOverlay/releases/latest/).
+2.  Unzip the file in a directory that **doesn't contain non-ASCII characters nor require administrative permissions** (see [here](https://github.com/TootieJin/pjsekai-overlay-APPEND/issues/5))
+3.  Open `holodOverlay.exe` to automatically download essential plugins. <u>You'll need to restart AviUtl ExEdit2 after this</u>.
 
 <img src="./icons/select-program.png"><br>
 
-4. In your `holodOverlay.exe` command prompt, input the chart ID including the prefix in the server list, and follow the instruction afterwards.
-- **Server Lists**
-  - **hololive Dreams**
-    - <u>Official server(s):</u>
-      - `holodori-`: hololive Dreams Unofficial Database ([sonolus.holodori.best](https://sonolus.holodori.best))
-    - <u>Custom server(s):</u>
-      - Oops. None yet!
-  - **Project Sekai**
-    - <u>Official server(s):</u>
-      - `sekai-best-`: Sekai Viewer ([sonolus.sekai.best](https://sonolus.sekai.best))
-      - `sss-`: Sbuga's Sonolus Server ([sonolus.sbuga.com](https://sonolus.sbuga.com))
-    - <u>Custom server(s):</u>
-      - `chcy-`: Chart Cyanvas
-        - `0`: Archive ([cc.milkbun.org](https://cc.milkbun.org))
-        - `1`: Offshoot server ([chart-cyanvas.com](https://chart-cyanvas.com))
-      - `ptlv-`: Potato Leaves ([ptlv.milkbun.org](https://ptlv.milkbun.org))
-      - <del>`utsk-`: Untitled Sekai ([us.pim4n-net.com](https://us.pim4n-net.com))</del>
-      - `UnCh-`: UntitledCharts ([untitledcharts.com](https://untitledcharts.com))
-    - <u>Local server(s):</u>
-      - `sync-`: Local Server ([ScoreSync](https://github.com/Piliman22/ScoreSync) + [ScoreSync Modern](https://github.com/UntitledCharts/ScoreSync-Modern))
-  - **Others**
-    - `custom-[Chart ID]`: Custom Server (Source URL)
+4.  In your `holodOverlay.exe` command prompt, input the chart ID including the prefix in the server list, and follow the instruction afterwards.
 
-5. A new Explorer window will pop up with the chart ID folder in `./holodOverlay/dist/`. Opening that folder, you'll see something like this. Double-click the `.aup2` file to open a holodOverlay project in AviUtl ExEdit2.
+*   **Server Lists**
+    *   **hololive Dreams**
+        *   <u>Official server(s):</u>
+            *   `holodori-`: hololive Dreams Unofficial Database ([sonolus.holodori.best](https://sonolus.holodori.best))
+        *   <u>Custom server(s):</u>
+            *   Oops. None yet!
+    *   **Project Sekai**
+        *   <u>Official server(s):</u>
+            *   `sekai-best-`: Sekai Viewer ([sonolus.sekai.best](https://sonolus.sekai.best))
+            *   `sss-`: Sbuga's Sonolus Server ([sonolus.sbuga.com](https://sonolus.sbuga.com))
+        *   <u>Custom server(s):</u>
+            *   `chcy-`: Chart Cyanvas
+                *   `0`: Archive ([cc.milkbun.org](https://cc.milkbun.org))
+                *   `1`: Offshoot server ([chart-cyanvas.com](https://chart-cyanvas.com))
+            *   `ptlv-`: Potato Leaves ([ptlv.milkbun.org](https://ptlv.milkbun.org))
+            *   <del>`utsk-`: Untitled Sekai ([us.pim4n-net.com](https://us.pim4n-net.com))</del>
+            *   `UnCh-`: UntitledCharts ([untitledcharts.com](https://untitledcharts.com))
+        *   <u>Local server(s):</u>
+            *   `sync-`: Local Server ([ScoreSync](https://github.com/Piliman22/ScoreSync) + [ScoreSync Modern](https://github.com/UntitledCharts/ScoreSync-Modern))
+    *   **Others**
+        *   `custom-[Chart ID]`: Custom Server (Source URL)
+
+5.  A new Explorer window will pop up with the chart ID folder in `./holodOverlay/dist/`. Opening that folder, you'll see something like this. Double-click the `.aup2` file to open a holodOverlay project in AviUtl ExEdit2.
 
 <img src="./icons/dist-preview.png"><br>
 
-6. Select a video and audio file in the timeline provided by aup2
-  - Click `Video File`\
-  <img src="./icons/aviutl2-initial.png" width=70%>
-  - On the right of the screen, scroll down then click the `File` box\
-  <img src="./icons/add-video-file.png" width=70%>
+6.  Select a video and audio file in the timeline provided by aup2
 
-> [!WARNING]
-> In this step, the video element in the _timeline_ uses [Unmult](https://github.com/mes51/AVIUtl2_Unmult), which converts all black (or white) pixels to transparent pixels for the accurate MV effect. **This is not the same as selecting "Blend Mode" as it does not produce the same effect!!**
+*   Click `Video File`\\
+      <img src="./icons/aviutl2-initial.png" width=70%>
+*   On the right of the screen, scroll down then click the `File` box\\
+      <img src="./icons/add-video-file.png" width=70%>
 
-7. Adjust the video & audio positioning as necessary.
+> \[!WARNING]
+> In this step, the video element in the *timeline* uses [Unmult](https://github.com/mes51/AVIUtl2_Unmult), which converts all black (or white) pixels to transparent pixels for the accurate MV effect. **This is not the same as selecting "Blend Mode" as it does not produce the same effect!!**
+
+7.  Adjust the video & audio positioning as necessary.
 
 <img src="./icons/aviutl2-video-preview.png">
 
-8. Go to `Root@holodOverlay` and adjust the `Offset`. **Make sure the first combo matches the first note hit in the video**
+8.  Go to `Root@holodOverlay` and adjust the `Offset`. **Make sure the first combo matches the first note hit in the video**
 
 <img src="./icons/root.png">
 
-9. Once finished, export your video as mp4: `File > Export > MP4 Exporter (by えすご/Esugo)`
+9.  Once finished, export your video as mp4: `File > Export > MP4 Exporter (by えすご/Esugo)`
 
 # UI Customization Specifications
+
 Below will provide all adjustments you can make on all holodOverlay elements, along with <u>Custom Skins</u>.
 
 ## Root@holodOverlay
@@ -157,6 +162,7 @@ Below will provide all adjustments you can make on all holodOverlay elements, al
 # Extras
 
 ## Skin Type List
+
 Below lists all holomem skins configurations in order.
 
 ```lua
